@@ -30,3 +30,13 @@ Abrir la consola en `http://localhost:8000/demo/` o Swagger en `http://localhost
 El Grupo 2 empleó la metodología en cascada para organizar los entregables de definición, requisitos, diseño, implementación, pruebas y entrega.
 
 Sebastián Pombet, Frank Martínez y Joaquín Becerra colaboraron en el proyecto. El equipo compartió tareas de desarrollo, integración, despliegue y documentación.
+Documentos de planificación y pruebas actualizados el 30 de noviembre de 2026
+
+[Documento de inicio AgeCare Administracion.docx](Fase%202/Documentacion/Documento%20de%20inicio%20AgeCare%20Administracion.docx)
+[EDT AgeCare Administracion.docx](Fase%202/Documentacion/EDT%20AgeCare%20Administracion.docx)
+[Plan_de_Trabajo_AgeCare_Administracion_Fase1.docx](Fase%202/Documentacion/Plan_de_Trabajo_AgeCare_Administracion_Fase1.docx)
+[Carta Gantt Capstone AgeCare Administrativo_(GanttPRO.com)_05-11-2026 12 49.xlsx](Fase%202/Documentacion/Carta%20Gantt%20Capstone%20AgeCare%20Administrativo_%28GanttPRO.com%29_05-11-2026%2012%2049.xlsx)
+[Pruebas de rendimiento AgeCare.docx](Fase%202/Documentacion/Pruebas%20de%20rendimiento%20AgeCare.docx)
+[AgeCare Administrativo - Plan de pruebas y evidencias.docx](Fase%202/Documentacion/AgeCare%20Administrativo%20-%20Plan%20de%20pruebas%20y%20evidencias.docx)
+
+El Excel GanttPRO se conserva sin cambios. La EDT reproduce su numeración. El documento de inicio consolida antecedentes existentes y no acredita una firma histórica. Las evidencias del ensayo local están en Fase 2/Documentacion/Evidencias de pruebas.

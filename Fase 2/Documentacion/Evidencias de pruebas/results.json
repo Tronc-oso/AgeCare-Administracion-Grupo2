@@ -1,0 +1,2684 @@
+{
+  "executed_at_utc": "2026-11-30T12:33:06.365273+00:00",
+  "base_url": "http://127.0.0.1:58040",
+  "code_commit": "b060456",
+  "python": "3.12.14",
+  "client": "httpx 0.29.0",
+  "design": "40 solicitudes por endpoint y nivel; tres GET; concurrencia 1, 5 y 10; tres calentamientos previos por endpoint; percentiles por rango más próximo. Login y calentamiento fuera de métricas. Sin umbral SLA preestablecido.",
+  "total_measured_requests": 360,
+  "results": [
+    {
+      "endpoint": "/api/v1/admin/auth/me",
+      "concurrency": 1,
+      "requests": 40,
+      "valid": 40,
+      "errors": 0,
+      "elapsed_s": 0.871,
+      "requests_per_second": 45.94,
+      "min_ms": 14.444,
+      "mean_ms": 21.69,
+      "p50_ms": 20.068,
+      "p95_ms": 31.595,
+      "p99_ms": 41.059,
+      "max_ms": 41.059,
+      "samples": [
+        {
+          "request": 1,
+          "ms": 19.253,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 2,
+          "ms": 17.298,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 3,
+          "ms": 20.696,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 4,
+          "ms": 31.595,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 5,
+          "ms": 19.701,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 6,
+          "ms": 22.915,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 7,
+          "ms": 16.264,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 8,
+          "ms": 17.289,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 9,
+          "ms": 17.829,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 10,
+          "ms": 14.444,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 11,
+          "ms": 15.548,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 12,
+          "ms": 16.479,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 13,
+          "ms": 18.28,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 14,
+          "ms": 22.732,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 15,
+          "ms": 28.35,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 16,
+          "ms": 29.772,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 17,
+          "ms": 24.285,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 18,
+          "ms": 22.988,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 19,
+          "ms": 41.059,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 20,
+          "ms": 30.077,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 21,
+          "ms": 32.581,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 22,
+          "ms": 23.279,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 23,
+          "ms": 18.385,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 24,
+          "ms": 18.346,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 25,
+          "ms": 20.085,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 26,
+          "ms": 18.814,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 27,
+          "ms": 25.032,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 28,
+          "ms": 20.068,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 29,
+          "ms": 19.865,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 30,
+          "ms": 16.543,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 31,
+          "ms": 16.936,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 32,
+          "ms": 20.859,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 33,
+          "ms": 21.147,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 34,
+          "ms": 20.843,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 35,
+          "ms": 18.917,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 36,
+          "ms": 17.407,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 37,
+          "ms": 21.551,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 38,
+          "ms": 26.341,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 39,
+          "ms": 18.654,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 40,
+          "ms": 25.167,
+          "status": 200,
+          "valid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "endpoint": "/api/v1/admin/auth/me",
+      "concurrency": 5,
+      "requests": 40,
+      "valid": 40,
+      "errors": 0,
+      "elapsed_s": 1.03,
+      "requests_per_second": 38.85,
+      "min_ms": 44.394,
+      "mean_ms": 124.35,
+      "p50_ms": 97.79,
+      "p95_ms": 337.483,
+      "p99_ms": 431.017,
+      "max_ms": 431.017,
+      "samples": [
+        {
+          "request": 1,
+          "ms": 44.394,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 2,
+          "ms": 97.79,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 6,
+          "ms": 75.42,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 8,
+          "ms": 67.472,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 9,
+          "ms": 115.406,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 3,
+          "ms": 314.474,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 10,
+          "ms": 104.083,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 5,
+          "ms": 397.939,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 11,
+          "ms": 100.09,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 7,
+          "ms": 337.483,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 4,
+          "ms": 431.017,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 13,
+          "ms": 79.688,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 12,
+          "ms": 91.221,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 14,
+          "ms": 105.18,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 15,
+          "ms": 98.435,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 16,
+          "ms": 106.691,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 17,
+          "ms": 88.443,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 18,
+          "ms": 86.675,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 19,
+          "ms": 67.632,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 20,
+          "ms": 84.027,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 21,
+          "ms": 79.913,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 23,
+          "ms": 111.892,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 22,
+          "ms": 127.066,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 24,
+          "ms": 122.955,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 26,
+          "ms": 133.545,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 25,
+          "ms": 146.159,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 29,
+          "ms": 108.136,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 27,
+          "ms": 130.42,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 28,
+          "ms": 135.362,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 31,
+          "ms": 88.739,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 30,
+          "ms": 111.417,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 32,
+          "ms": 90.526,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 33,
+          "ms": 88.805,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 34,
+          "ms": 91.461,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 36,
+          "ms": 95.588,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 35,
+          "ms": 115.722,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 37,
+          "ms": 74.122,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 38,
+          "ms": 85.006,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 39,
+          "ms": 85.695,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 40,
+          "ms": 57.844,
+          "status": 200,
+          "valid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "endpoint": "/api/v1/admin/auth/me",
+      "concurrency": 10,
+      "requests": 40,
+      "valid": 40,
+      "errors": 0,
+      "elapsed_s": 0.9,
+      "requests_per_second": 44.44,
+      "min_ms": 75.205,
+      "mean_ms": 187.43,
+      "p50_ms": 163.683,
+      "p95_ms": 351.361,
+      "p99_ms": 355.623,
+      "max_ms": 355.623,
+      "samples": [
+        {
+          "request": 1,
+          "ms": 128.392,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 2,
+          "ms": 138.24,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 5,
+          "ms": 151.888,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 8,
+          "ms": 150.092,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 4,
+          "ms": 182.837,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 10,
+          "ms": 180.726,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 7,
+          "ms": 218.523,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 12,
+          "ms": 116.132,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 3,
+          "ms": 278.296,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 6,
+          "ms": 268.872,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 14,
+          "ms": 125.42,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 11,
+          "ms": 181.184,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 13,
+          "ms": 163.41,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 17,
+          "ms": 92.314,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 16,
+          "ms": 142.905,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 19,
+          "ms": 75.205,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 9,
+          "ms": 351.361,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 15,
+          "ms": 212.812,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 20,
+          "ms": 153.001,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 22,
+          "ms": 150.173,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 21,
+          "ms": 174.614,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 26,
+          "ms": 137.451,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 18,
+          "ms": 265.436,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 27,
+          "ms": 163.607,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 29,
+          "ms": 117.901,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 23,
+          "ms": 246.142,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 32,
+          "ms": 83.6,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 25,
+          "ms": 276.515,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 28,
+          "ms": 214.433,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 31,
+          "ms": 178.456,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 30,
+          "ms": 200.28,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 24,
+          "ms": 353.308,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 34,
+          "ms": 160.195,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 36,
+          "ms": 163.683,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 37,
+          "ms": 180.25,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 39,
+          "ms": 123.113,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 38,
+          "ms": 170.742,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 40,
+          "ms": 153.047,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 35,
+          "ms": 317.06,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 33,
+          "ms": 355.623,
+          "status": 200,
+          "valid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "endpoint": "/api/v1/admin/support/tickets?page=1",
+      "concurrency": 1,
+      "requests": 40,
+      "valid": 40,
+      "errors": 0,
+      "elapsed_s": 2.121,
+      "requests_per_second": 18.86,
+      "min_ms": 24.493,
+      "mean_ms": 52.92,
+      "p50_ms": 41.773,
+      "p95_ms": 122.374,
+      "p99_ms": 132.106,
+      "max_ms": 132.106,
+      "samples": [
+        {
+          "request": 1,
+          "ms": 57.078,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 2,
+          "ms": 36.091,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 3,
+          "ms": 38.551,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 4,
+          "ms": 132.106,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 5,
+          "ms": 27.145,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 6,
+          "ms": 28.727,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 7,
+          "ms": 27.561,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 8,
+          "ms": 25.375,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 9,
+          "ms": 27.995,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 10,
+          "ms": 24.493,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 11,
+          "ms": 30.512,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 12,
+          "ms": 32.477,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 13,
+          "ms": 72.1,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 14,
+          "ms": 122.374,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 15,
+          "ms": 68.229,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 16,
+          "ms": 129.806,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 17,
+          "ms": 98.922,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 18,
+          "ms": 85.96,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 19,
+          "ms": 27.632,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 20,
+          "ms": 28.473,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 21,
+          "ms": 75.811,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 22,
+          "ms": 39.635,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 23,
+          "ms": 39.264,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 24,
+          "ms": 41.773,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 25,
+          "ms": 35.491,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 26,
+          "ms": 31.813,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 27,
+          "ms": 36.988,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 28,
+          "ms": 54.572,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 29,
+          "ms": 38.313,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 30,
+          "ms": 50.884,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 31,
+          "ms": 46.209,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 32,
+          "ms": 54.207,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 33,
+          "ms": 44.031,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 34,
+          "ms": 82.934,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 35,
+          "ms": 55.874,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 36,
+          "ms": 45.237,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 37,
+          "ms": 36.816,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 38,
+          "ms": 41.991,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 39,
+          "ms": 53.062,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 40,
+          "ms": 90.426,
+          "status": 200,
+          "valid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "endpoint": "/api/v1/admin/support/tickets?page=1",
+      "concurrency": 5,
+      "requests": 40,
+      "valid": 40,
+      "errors": 0,
+      "elapsed_s": 2.599,
+      "requests_per_second": 15.39,
+      "min_ms": 128.049,
+      "mean_ms": 311.99,
+      "p50_ms": 291.963,
+      "p95_ms": 463.921,
+      "p99_ms": 829.875,
+      "max_ms": 829.875,
+      "samples": [
+        {
+          "request": 1,
+          "ms": 128.049,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 2,
+          "ms": 131.578,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 5,
+          "ms": 162.217,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 4,
+          "ms": 197.072,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 3,
+          "ms": 219.876,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 7,
+          "ms": 159.383,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 8,
+          "ms": 170.383,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 9,
+          "ms": 171.082,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 10,
+          "ms": 248.446,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 11,
+          "ms": 217.696,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 12,
+          "ms": 239.604,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 13,
+          "ms": 296.201,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 14,
+          "ms": 291.963,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 15,
+          "ms": 350.095,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 6,
+          "ms": 829.875,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 16,
+          "ms": 382.956,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 17,
+          "ms": 400.224,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 18,
+          "ms": 463.921,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 19,
+          "ms": 379.763,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 21,
+          "ms": 370.003,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 20,
+          "ms": 446.243,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 22,
+          "ms": 395.178,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 24,
+          "ms": 327.068,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 23,
+          "ms": 349.004,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 25,
+          "ms": 274.076,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 26,
+          "ms": 281.211,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 27,
+          "ms": 290.16,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 28,
+          "ms": 281.764,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 30,
+          "ms": 262.314,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 29,
+          "ms": 345.46,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 31,
+          "ms": 355.5,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 32,
+          "ms": 322.224,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 33,
+          "ms": 331.387,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 35,
+          "ms": 312.476,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 36,
+          "ms": 256.568,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 37,
+          "ms": 314.96,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 39,
+          "ms": 238.034,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 38,
+          "ms": 309.491,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 40,
+          "ms": 253.168,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 34,
+          "ms": 722.966,
+          "status": 200,
+          "valid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "endpoint": "/api/v1/admin/support/tickets?page=1",
+      "concurrency": 10,
+      "requests": 40,
+      "valid": 40,
+      "errors": 0,
+      "elapsed_s": 1.737,
+      "requests_per_second": 23.03,
+      "min_ms": 160.442,
+      "mean_ms": 401.18,
+      "p50_ms": 348.002,
+      "p95_ms": 838.744,
+      "p99_ms": 983.789,
+      "max_ms": 983.789,
+      "samples": [
+        {
+          "request": 2,
+          "ms": 160.442,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 1,
+          "ms": 166.243,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 9,
+          "ms": 275.114,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 6,
+          "ms": 292.538,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 4,
+          "ms": 343.828,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 12,
+          "ms": 250.378,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 8,
+          "ms": 401.169,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 15,
+          "ms": 209.009,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 16,
+          "ms": 227.276,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 17,
+          "ms": 242.527,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 11,
+          "ms": 638.616,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 18,
+          "ms": 241.557,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 7,
+          "ms": 801.779,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 5,
+          "ms": 838.744,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 19,
+          "ms": 252.054,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 10,
+          "ms": 876.254,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 3,
+          "ms": 983.789,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 20,
+          "ms": 345.447,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 13,
+          "ms": 733.835,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 14,
+          "ms": 743.467,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 21,
+          "ms": 321.237,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 22,
+          "ms": 355.021,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 23,
+          "ms": 369.269,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 24,
+          "ms": 358.662,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 26,
+          "ms": 338.621,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 25,
+          "ms": 382.48,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 27,
+          "ms": 338.815,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 28,
+          "ms": 348.002,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 29,
+          "ms": 385.742,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 30,
+          "ms": 384.736,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 31,
+          "ms": 382.717,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 33,
+          "ms": 370.216,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 32,
+          "ms": 405.67,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 36,
+          "ms": 304.097,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 34,
+          "ms": 378.963,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 35,
+          "ms": 380.379,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 38,
+          "ms": 308.659,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 37,
+          "ms": 350.197,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 39,
+          "ms": 263.791,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 40,
+          "ms": 295.939,
+          "status": 200,
+          "valid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "endpoint": "/api/v1/admin/metrics/commercial/summary?period=current_month",
+      "concurrency": 1,
+      "requests": 40,
+      "valid": 40,
+      "errors": 0,
+      "elapsed_s": 1.667,
+      "requests_per_second": 24.0,
+      "min_ms": 27.454,
+      "mean_ms": 41.58,
+      "p50_ms": 33.884,
+      "p95_ms": 67.166,
+      "p99_ms": 80.94,
+      "max_ms": 80.94,
+      "samples": [
+        {
+          "request": 1,
+          "ms": 80.94,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 2,
+          "ms": 67.166,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 3,
+          "ms": 64.942,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 4,
+          "ms": 66.261,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 5,
+          "ms": 71.568,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 6,
+          "ms": 62.935,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 7,
+          "ms": 63.552,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 8,
+          "ms": 54.593,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 9,
+          "ms": 46.784,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 10,
+          "ms": 29.057,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 11,
+          "ms": 39.958,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 12,
+          "ms": 29.397,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 13,
+          "ms": 29.046,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 14,
+          "ms": 28.846,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 15,
+          "ms": 29.966,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 16,
+          "ms": 27.716,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 17,
+          "ms": 31.979,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 18,
+          "ms": 29.345,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 19,
+          "ms": 27.736,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 20,
+          "ms": 29.084,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 21,
+          "ms": 28.29,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 22,
+          "ms": 27.454,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 23,
+          "ms": 29.639,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 24,
+          "ms": 28.567,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 25,
+          "ms": 31.274,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 26,
+          "ms": 33.884,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 27,
+          "ms": 29.528,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 28,
+          "ms": 38.073,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 29,
+          "ms": 48.449,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 30,
+          "ms": 40.991,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 31,
+          "ms": 35.132,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 32,
+          "ms": 53.768,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 33,
+          "ms": 49.324,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 34,
+          "ms": 33.748,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 35,
+          "ms": 51.297,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 36,
+          "ms": 30.191,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 37,
+          "ms": 53.645,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 38,
+          "ms": 30.699,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 39,
+          "ms": 39.599,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 40,
+          "ms": 38.922,
+          "status": 200,
+          "valid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "endpoint": "/api/v1/admin/metrics/commercial/summary?period=current_month",
+      "concurrency": 5,
+      "requests": 40,
+      "valid": 40,
+      "errors": 0,
+      "elapsed_s": 2.287,
+      "requests_per_second": 17.49,
+      "min_ms": 112.335,
+      "mean_ms": 281.54,
+      "p50_ms": 217.013,
+      "p95_ms": 518.822,
+      "p99_ms": 776.751,
+      "max_ms": 776.751,
+      "samples": [
+        {
+          "request": 1,
+          "ms": 112.335,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 2,
+          "ms": 148.217,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 4,
+          "ms": 175.264,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 5,
+          "ms": 181.158,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 3,
+          "ms": 200.496,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 6,
+          "ms": 172.777,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 7,
+          "ms": 142.419,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 8,
+          "ms": 217.013,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 10,
+          "ms": 211.156,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 9,
+          "ms": 277.174,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 12,
+          "ms": 247.561,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 11,
+          "ms": 275.073,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 13,
+          "ms": 257.662,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 14,
+          "ms": 457.406,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 17,
+          "ms": 483.41,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 16,
+          "ms": 518.822,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 18,
+          "ms": 409.294,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 15,
+          "ms": 776.751,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 21,
+          "ms": 359.126,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 20,
+          "ms": 384.157,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 22,
+          "ms": 370.212,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 19,
+          "ms": 564.913,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 23,
+          "ms": 270.809,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 24,
+          "ms": 322.297,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 26,
+          "ms": 312.912,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 27,
+          "ms": 343.967,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 25,
+          "ms": 378.049,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 28,
+          "ms": 322.884,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 29,
+          "ms": 167.174,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 30,
+          "ms": 202.935,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 31,
+          "ms": 202.798,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 33,
+          "ms": 210.369,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 34,
+          "ms": 189.435,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 36,
+          "ms": 148.113,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 35,
+          "ms": 196.832,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 37,
+          "ms": 152.857,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 38,
+          "ms": 164.528,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 39,
+          "ms": 128.532,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 40,
+          "ms": 128.628,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 32,
+          "ms": 476.085,
+          "status": 200,
+          "valid": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "endpoint": "/api/v1/admin/metrics/commercial/summary?period=current_month",
+      "concurrency": 10,
+      "requests": 40,
+      "valid": 40,
+      "errors": 0,
+      "elapsed_s": 1.904,
+      "requests_per_second": 21.0,
+      "min_ms": 177.689,
+      "mean_ms": 454.55,
+      "p50_ms": 364.695,
+      "p95_ms": 1061.126,
+      "p99_ms": 1197.732,
+      "max_ms": 1197.732,
+      "samples": [
+        {
+          "request": 1,
+          "ms": 291.113,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 2,
+          "ms": 289.592,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 5,
+          "ms": 280.907,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 8,
+          "ms": 302.507,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 6,
+          "ms": 453.368,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 4,
+          "ms": 461.894,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 3,
+          "ms": 688.762,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 11,
+          "ms": 399.727,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 9,
+          "ms": 705.704,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 16,
+          "ms": 374.244,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 15,
+          "ms": 405.806,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 19,
+          "ms": 230.335,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 20,
+          "ms": 302.194,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 13,
+          "ms": 879.485,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 21,
+          "ms": 316.96,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 7,
+          "ms": 1188.593,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 14,
+          "ms": 881.494,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 10,
+          "ms": 1197.732,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 22,
+          "ms": 295.576,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 12,
+          "ms": 1061.126,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 23,
+          "ms": 359.21,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 18,
+          "ms": 837.204,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 24,
+          "ms": 372.015,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 27,
+          "ms": 372.837,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 25,
+          "ms": 405.17,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 26,
+          "ms": 414.609,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 28,
+          "ms": 410.064,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 29,
+          "ms": 387.277,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 17,
+          "ms": 958.916,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 30,
+          "ms": 364.695,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 31,
+          "ms": 249.431,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 33,
+          "ms": 224.337,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 32,
+          "ms": 244.339,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 34,
+          "ms": 214.421,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 36,
+          "ms": 227.886,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 35,
+          "ms": 255.469,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 38,
+          "ms": 216.194,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 37,
+          "ms": 245.539,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 39,
+          "ms": 237.597,
+          "status": 200,
+          "valid": true,
+          "error": null
+        },
+        {
+          "request": 40,
+          "ms": 177.689,
+          "status": 200,
+          "valid": true,
+          "error": null
+        }
+      ]
+    }
+  ]
+}

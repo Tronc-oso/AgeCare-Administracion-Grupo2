@@ -1,0 +1,9 @@
+{
+  "ServerVersion": "29.9.3",
+  "OperatingSystem": "Docker Desktop",
+  "OSType": "linux",
+  "Architecture": "x86_64",
+  "NCPU": 4,
+  "MemTotal": 8284323840,
+  "Driver": "overlayfs"
+}

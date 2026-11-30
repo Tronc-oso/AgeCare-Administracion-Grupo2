@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuites name="pytest tests">
+  <testsuite name="pytest" errors="0" failures="0" skipped="0" tests="7" time="3.293" timestamp="2026-11-26T16:44:02.009103-03:00" hostname="DESKTOP-OARSNOR">
+    <testcase classname="tests.test_auth" name="test_login_ok" time="1.042"/>
+    <testcase classname="tests.test_auth" name="test_login_bad_password" time="0.323"/>
+    <testcase classname="tests.test_auth" name="test_login_unknown_email_same_error" time="0.115"/>
+    <testcase classname="tests.test_auth" name="test_me_and_permissions" time="0.727"/>
+    <testcase classname="tests.test_auth" name="test_refresh_rotation" time="0.559"/>
+    <testcase classname="tests.test_auth" name="test_role_forbidden_on_settings" time="0.405"/>
+    <testcase classname="tests.test_auth" name="test_requires_token" time="0.013"/>
+  </testsuite>
+</testsuites>
